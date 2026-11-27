@@ -1,4 +1,4 @@
-version: 1.1.2
+version: 1.1.3
 teleport:
   title:
     main: '&e请不要移动...'
@@ -90,6 +90,9 @@ function:
       clear: '晴天'
       rain: '下雨'
       thunder: '雷暴'
+  debug:
+    enabled: '&a✔ 已开启调试模式'
+    disabled: '&e已关闭调试模式'
   unknown: '&c未知指令，请重新输入'
 server:
   time:
