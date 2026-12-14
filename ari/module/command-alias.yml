@@ -1,4 +1,4 @@
-version: 1.1
+version: 1.2
 aliases:
   ari:
     enable: true
@@ -75,3 +75,6 @@ aliases:
   vanish:
     enable: true
     usage: "/vanish 让自己进入全局隐身状态"
+  mute:
+    enable: true
+    usage: "/mute <add | remove | list> 禁言管理：add 禁言玩家，remove 解除禁言，list 查看禁言列表"

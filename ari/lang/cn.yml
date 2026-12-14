@@ -1,4 +1,4 @@
-version: 1.1.3
+version: 1.1.4
 teleport:
   title:
     main: '&e请不要移动...'
@@ -68,6 +68,18 @@ function:
     page-title:
       whitelist: '&7白名单列表'
       ban: '&7封禁列表'
+  mute:
+    mute-success: '&a✔ 已禁言玩家 &6<player_name>&a，时长 &6<mute_total_time>&a，原因：&3<mute_reason>'
+    unmute-success: '&a✔ 已解除玩家 &6<player_name> &a的禁言'
+    already-muted: '&c✖ 该玩家已被禁言'
+    not-muted: '&c✖ 该玩家当前未被禁言'
+    mute-failure: '&c✖ 禁言失败，请查看控制台'
+    player-muted: '&c你已被禁言！原因：&3<mute_reason> &7剩余时间：&6<mute_end_time>'
+    released: '&a✔ 你的禁言已解除，可以正常发言了'
+    broadcast: '&e玩家 &6<player_name> &e被操作员 &6<mute_operator> &e禁言了，时长 &6<mute_total_time>'
+    list-requesting: '&3查询数据中...'
+    list-request-error: '&c数据查询失败，请检查控制台'
+    page-title: '&7禁言列表'
   enchant:
     not-exist: '&c✖ 该附魔类型不存在'
     can-not-apply-item: '&c✖ 该类型的附魔无法作用在此物品上'
@@ -159,6 +171,14 @@ server:
           - '&e- &6<player_name>'
           - '&f操作员: &6<zako_whitelist_operator>'
           - '&f备注: <zako_list_item_remark>'
+      unable-record: '&7可能原因：玩家尚未登录服务器'
+    mute:
+      list-show:
+        - '&e- &6<player_name>'
+        - '&f原因: &3<mute_reason>'
+        - '&f操作员: &6<mute_operator>'
+        - '&f禁言时长: &c<mute_total_time>'
+        - '&f结束时间: &e<mute_end_time>'
       unable-record: '&7可能原因：玩家尚未登录服务器'
     afk:
       player-leave: "&f玩家 &6<player_name> &f暂时&c离开了&f游戏"
