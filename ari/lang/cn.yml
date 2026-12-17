@@ -184,6 +184,7 @@ server:
       player-leave: "&f玩家 &6<player_name> &f暂时&c离开了&f游戏"
       player-back: "&f玩家 &6<player_name> &a回到了&f游戏"
       break-hint: '&7(晃动视角解除 AFK 状态)'
+      pass: '&e你拥有 &6ari.pass-afk &e权限，不会进入 AFK 状态'
       title: '&e⏳ 你现在进入了暂离状态'
       sub-title:
         - '&a好好休息，是不是在吃饭呢？'
