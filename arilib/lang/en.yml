@@ -1,4 +1,4 @@
-version: 1.4
+version: 1.5
 base:
   command:
     disabled: "&cThis command is currently disabled!"
@@ -23,6 +23,11 @@ base:
   free: '&aFree'
   no-record: '&cNo records'
   none: '&7None'
+  time:
+    unit-day: 'd'
+    unit-hour: 'h'
+    unit-minute: 'm'
+    unit-second: 's'
   on-edit:
     cancel: '&eOperation cancelled!'
     timeout-cancel: '&7Edit timed out, automatically cancelled!'

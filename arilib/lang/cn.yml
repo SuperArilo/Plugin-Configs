@@ -1,4 +1,4 @@
-version: 1.4
+version: 1.5
 base:
   command:
     disabled: "&c当前指令已经被禁用！"
@@ -23,6 +23,11 @@ base:
   free: '&a免费'
   no-record: '&c无记录'
   none: '&7无'
+  time:
+    unit-day: '天'
+    unit-hour: '小时'
+    unit-minute: '分钟'
+    unit-second: '秒'
   on-edit:
     cancel: '&e已取消操作！'
     timeout-cancel: '&7编辑超时，已自动取消！'

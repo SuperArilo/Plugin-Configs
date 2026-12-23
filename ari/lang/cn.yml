@@ -1,4 +1,4 @@
-version: 1.1.5
+version: 1.1.7
 teleport:
   title:
     main: '&e请不要移动...'
@@ -80,6 +80,8 @@ function:
     list-requesting: '&3查询数据中...'
     list-request-error: '&c数据查询失败，请检查控制台'
     page-title: '&7禁言列表'
+  rank:
+    page-title: '&7在线时长排行榜'
   enchant:
     not-exist: '&c✖ 该附魔类型不存在'
     can-not-apply-item: '&c✖ 该类型的附魔无法作用在此物品上'
@@ -189,6 +191,8 @@ server:
       sub-title:
         - '&a好好休息，是不是在吃饭呢？'
         - '&a去喝杯水吧，别忘了回来~'
+    rank:
+      list-show: '&e#<rank> &6<player_name> &7在线时长: &6<online_time>'
   boss-bar:
     player-attack: "<mob> &6<mob_current_health>&f / &3<mob_max_health>"
   maintenance:
