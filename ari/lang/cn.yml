@@ -1,4 +1,4 @@
-version: 1.1.4
+version: 1.1.5
 teleport:
   title:
     main: '&e请不要移动...'
@@ -196,3 +196,151 @@ server:
     on-disable: '&a服务器维护模式已关闭'
     to-player: '&e服务器维护模式已开启，你将在 &6<maintenance_kick_delay>秒 &e被强制踢出服务器'
     when-player-join: '&6服务器正在维护中，请稍后尝试'
+lang:
+  switched: '&a✔ 语言已切换为 &6<lang_code>&a！'
+  not-found: '&c语言文件不存在: &6<lang_code>&c，可用语言: &7<available_langs>'
+gui:
+  home:
+    title: '%player_name%的家列表'
+    back:
+      name: '返回'
+      lore:
+        - '&6点击返回或者关闭'
+    prev:
+      name: '上一页'
+      lore:
+        - '&6点击切换到上一页'
+    next:
+      name: '下一页'
+      lore:
+        - '&6点击切换到下一页'
+    data:
+      lore:
+        - "&2ID: &6<id>"
+        - "&2x: &6<x> &2y: &6<y> &2z: &6<z>"
+        - "&2世界: &6<world_name>"
+        - "&7左击: &6传送"
+        - "&7右击: &6编辑"
+  home-edit:
+    title: '家编辑'
+    back:
+      name: '返回'
+      lore:
+        - '&6点击返回到家列表'
+    icon:
+      name: '当前图标'
+      lore:
+        - '&6拖拽其他方块替换图标'
+    location:
+      name: "&2x: &6<x> &2y: &6<y> &2z: &6<z>"
+      lore:
+        - '&2左击: &6设置为当前位置'
+    top-slot:
+      name: "置顶显示"
+      lore:
+        - '&2左击: &6将当前Home置顶显示'
+        - '&7当前置顶状态: <top_slot>'
+    rename:
+      lore:
+        - '&2左击: &6重新设置显示名称'
+    delete:
+      name: '&c删除家'
+      lore:
+        - '&5点击删除家'
+        - '&c此操作不可逆'
+    save:
+      name: '&6保存修改'
+  warp:
+    title: '地标列表'
+    back:
+      name: '返回'
+      lore:
+        - '&6点击返回或者关闭'
+    prev:
+      name: '上一页'
+      lore:
+        - '&6点击切换到上一页'
+    next:
+      name: '下一页'
+      lore:
+        - '&6点击切换到下一页'
+    data:
+      lore:
+        - "&2ID: &6<id>"
+        - "&2x: &6<x> &2y: &6<y> &2z: &6<z>"
+        - "&2世界: &6<world_name>"
+        - "&2创建者: &6<player_name>"
+        - "&3花费: &7<cost>"
+        - "&3权限: &7<permission>"
+        - "&7左击: &6传送"
+        - "&7右击: &6编辑"
+  warp-edit:
+    title: '地标编辑'
+    back:
+      name: '返回'
+      lore:
+        - '&6点击返回到地标列表'
+    icon:
+      name: '当前图标'
+      lore:
+        - '&6拖拽其他方块替换图标'
+    location:
+      name: "&2x: &6<x> &2y: &6<y> &2z: &6<z>"
+      lore:
+        - '&2左击: &6设置为当前位置'
+    top-slot:
+      name: "置顶显示"
+      lore:
+        - '&2左击: &6将当前地标置顶显示'
+        - '&7当前置顶状态: <top_slot>'
+    rename:
+      lore:
+        - '&2左击: &6重新设置显示名称'
+    permission:
+      lore:
+        - '&2左击: &6重新设置权限节点'
+        - '&2右击: &6清空当前权限节点'
+    cost:
+      lore:
+        - '&2左击: &6重新设置花费的价格'
+    delete:
+      name: '&c删除地标'
+      lore:
+        - '&5点击删除地标'
+        - '&c此操作不可逆'
+    save:
+      name: '&6保存修改'
+  check-inventory:
+    title: '%player_name%的背包'
+    off-hand:
+      name: "&6左手"
+      lore:
+        - "&7未装备"
+    helmet:
+      name: "&6头盔"
+      lore:
+        - "&7未装备"
+    chestplate:
+      name: "&6胸甲"
+      lore:
+        - "&7未装备"
+    leggings:
+      name: "&6裤子"
+      lore:
+        - "&7未装备"
+    boots:
+      name: "&6鞋子"
+      lore:
+        - "&7未装备"
+    experience:
+      name: "&6经验值"
+      lore:
+        - "&7已获得总经验值: &6<player_total_experience>"
+        - "&7当前等级: &6<player_level>"
+        - "&7下一级进度: &6<player_exp>"
+    location:
+      name: "&6当前所在世界"
+      lore:
+        - "<world_name>"
+        - "&2x&7: &6<x> &2y&7: &6<y> &2z&7: &6<z>"
+        - "&7点击传送到此处"

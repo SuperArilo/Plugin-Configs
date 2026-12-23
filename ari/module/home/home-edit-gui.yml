@@ -1,5 +1,5 @@
-version: 1
-title: '家编辑'
+version: 2
+title: 'gui.home-edit.title'
 row: 5
 mask:
   name: ''
@@ -7,50 +7,48 @@ mask:
   slot: [0,1,2,3,4,5,6,7,9,17,18,26,27,35,36,37,38,39,41,42,43,44]
 functionItems:
   back:
-    name: '返回'
+    name: 'gui.home-edit.back.name'
     type: REBACK
     material: redstone
     slot: [40]
     lore:
-      - '&6点击返回到家列表'
+      - 'gui.home-edit.back.lore'
   icon:
-    name: '当前图标'
+    name: 'gui.home-edit.icon.name'
     type: ICON
     material: stone
     slot: [13]
     lore:
-      - '&6拖拽其他方块替换图标'
+      - 'gui.home-edit.icon.lore'
   location:
-    name: "&2x: &6<x> &2y: &6<y> &2z: &6<z>"
+    name: 'gui.home-edit.location.name'
     type: LOCATION
     material: compass
     slot: [20]
     lore:
-      - '&2左击: &6设置为当前位置'
+      - 'gui.home-edit.location.lore'
   top_slot:
-    name: "置顶显示"
+    name: 'gui.home-edit.top-slot.name'
     type: TOP_SLOT
     material: DIAMOND
     slot: [22]
     lore:
-      - '&2左击: &6将当前Home置顶显示'
-      - '&7当前置顶状态: <top_slot>'
+      - 'gui.home-edit.top-slot.lore'
   rename:
     type: RENAME
     material: name_tag
     slot: [24]
     lore:
-      - '&2左击: &6重新设置显示名称'
+      - 'gui.home-edit.rename.lore'
   delete:
-    name: '&c删除家'
+    name: 'gui.home-edit.delete.name'
     type: DELETE
     material: barrier
     slot: [8]
     lore:
-      - '&5点击删除家'
-      - '&c此操作不可逆'
+      - 'gui.home-edit.delete.lore'
   save:
-    name: '&6保存修改'
+    name: 'gui.home-edit.save.name'
     type: SAVE
     material: GREEN_CARPET
     slot: [44]

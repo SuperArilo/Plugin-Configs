@@ -1,5 +1,5 @@
-version: 1
-title: '%player_name%的背包'
+version: 2
+title: 'gui.check-inventory.title'
 row: 6
 functionItems:
   player_head:
@@ -7,58 +7,54 @@ functionItems:
     material: PLAYER_HEAD
     slot: [0]
   off_hand:
-    name: "&6左手"
+    name: 'gui.check-inventory.off-hand.name'
     type: PLAYER_OFF_HAND
     material: BONE
     slot: [9]
     lore:
-      - "&7未装备"
+      - 'gui.check-inventory.off-hand.lore'
   helmet:
-    name: "&6头盔"
+    name: 'gui.check-inventory.helmet.name'
     type: PLAYER_HELMET
     material: ARMOR_STAND
     slot: [1]
     lore:
-      - "&7未装备"
+      - 'gui.check-inventory.helmet.lore'
   chestplate:
-    name: "&6胸甲"
+    name: 'gui.check-inventory.chestplate.name'
     type: PLAYER_CHESTPLATE
     material: ARMOR_STAND
     slot: [10]
     lore:
-      - "&7未装备"
+      - 'gui.check-inventory.chestplate.lore'
   leggings:
-    name: "&6裤子"
+    name: 'gui.check-inventory.leggings.name'
     type: PLAYER_LEGGINGS
     material: ARMOR_STAND
     slot: [3]
     lore:
-      - "&7未装备"
+      - 'gui.check-inventory.leggings.lore'
   boots:
-    name: "&6鞋子"
+    name: 'gui.check-inventory.boots.name'
     type: PLAYER_BOOTS
     material: ARMOR_STAND
     slot: [12]
     lore:
-      - "&7未装备"
+      - 'gui.check-inventory.boots.lore'
   experience:
-    name: "&6经验值"
+    name: 'gui.check-inventory.experience.name'
     type: PLAYER_EXPERIENCE
     material: EXPERIENCE_BOTTLE
     slot: [6]
     lore:
-      - "&7已获得总经验值: &6<player_total_experience>"
-      - "&7当前等级: &6<player_level>"
-      - "&7下一级进度: &6<player_exp>"
+      - 'gui.check-inventory.experience.lore'
   location:
-    name: "&6当前所在世界"
+    name: 'gui.check-inventory.location.name'
     type: LOCATION
     material: COMPASS
     slot: [15]
     lore:
-      - "<world_name>"
-      - "&2x&7: &6<x> &2y&7: &6<y> &2z&7: &6<z>"
-      - "&7点击传送到此处"
+      - 'gui.check-inventory.location.lore'
 
 shortcutBar: [45, 46, 47, 48, 49, 50, 51, 52, 53]
 playerInventory: [18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44]

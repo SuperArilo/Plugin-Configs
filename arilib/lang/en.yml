@@ -1,0 +1,127 @@
+version: 1.4
+base:
+  command:
+    disabled: "&cThis command is currently disabled!"
+    self-not-allowed: "&cThis command cannot be used on yourself!"
+    execute-success: "&aOperation successful"
+    execute-fail: "&cOperation failed"
+  permission:
+    no-permission: '&4You do not have permission to execute this command'
+  page-change:
+    none-prev: '&cThis is already the first page'
+    none-next: '&cNo more data to query'
+    requesting: '&3Querying data...'
+    request-error: '&cData query failed, please check the console'
+  page:
+    prev: "&f[&bPrevious Page&f]"
+    next: "&f[&bNext Page&f]"
+    line-start: "&a----- <page_title> -----"
+    line-end: "&a----<page_prev_text><page_next_text>&a----&6<current_page>&f/&9<total_page>&a--&7Total: &6<total_data_records>"
+  on-error: '&cAn error occurred while the server was executing, please contact an administrator'
+  yes_re: '&aYes'
+  no_re: '&cNo'
+  free: '&aFree'
+  no-record: '&cNo records'
+  none: '&7None'
+  on-edit:
+    cancel: '&eOperation cancelled!'
+    timeout-cancel: '&7Edit timed out, automatically cancelled!'
+    title: '&fPlease enter new content'
+    sub-title: '&7Type &6cancel &7to cancel'
+    input-error: '&cThere is an error in your input, please check!'
+    rename:
+      name-error: '&cThe name is invalid'
+      name-too-long: '&cThe name is too long'
+    permission:
+      permission-error: '&cThe permission node requirement is not met'
+    number:
+      exceed-limit: '&cThe number entered is too large'
+      format-error: '&cThe input is not a valid number'
+  save:
+    done: '&a✔ Saved successfully'
+    ing: '&e⏳ Saving...'
+    error: '&c✖ Save failed, please contact an administrator'
+  task:
+    already-exits: '&eYou currently have a task already running'
+    occupied: '&6The current task is occupied by someone else, please try again later'
+  on-player:
+    self: '&6Themselves'
+    not-exist: '&c✖ Player does not exist'
+    hand-no-item: '&cYou are not holding any item'
+    unable-player: '&cThis player is offline or does not exist!'
+    fail-by-player-online: '&cThe player is online, this operation cannot be performed'
+    data-changed: '&aYour data has changed, please re-login to the server!'
+  require-pre-plugin: "&cRequired prerequisite plugin is missing, cannot run"
+server:
+  message:
+    about:
+      - 'Server version: &6<server_version>'
+      - 'Plugin name: &6<plugin_name>'
+      - 'API version: &6<plugin_build_version>'
+      - 'Build time: &6<plugin_build_time>'
+      - 'Commit time: &6<plugin_commit_time>'
+      - 'Commit message: &6<plugin_commit_message>'
+      - 'Debug mode enabled: &6<plugin_debug_status>'
+function:
+  reload:
+    doing: '&eReloading plugin...'
+    success: '&a✔ Plugin reloaded successfully!'
+  public:
+    agree: '&a✔ [Agree]'
+    center: '&fOr'
+    refuse: '&c✖ [Refuse]'
+    not-player: '&cThis command can only be used in-game!'
+    fail: '&cThe command is missing arguments or the input is incorrect!'
+  teleport:
+    success: '&a✔ Teleport successful!'
+    break: '&c✖ Teleport was blocked or cancelled during the process'
+    error: '&cTeleport state error, unable to complete teleport'
+    unable-player: '&cThis player is offline or does not exist!'
+    has-teleport: '&eYou have a teleport in progress'
+    not-safe-location: '&eThe current location is not safe, the location has been adjusted'
+    no-permission: '&cDue to restrictions, you do not have permission to teleport here'
+enchantment:
+  protection: "Protection"
+  fire_protection: "Fire Protection"
+  feather_falling: "Feather Falling"
+  blast_protection: "Blast Protection"
+  projectile_protection: "Projectile Protection"
+  respiration: "Respiration"
+  aqua_affinity: "Aqua Affinity"
+  thorns: "Thorns"
+  depth_strider: "Depth Strider"
+  frost_walker: "Frost Walker"
+  binding_curse: "Binding Curse"
+  sharpness: "Sharpness"
+  smite: "Smite"
+  bane_of_arthropods: "Bane of Arthropods"
+  knockback: "Knockback"
+  fire_aspect: "Fire Aspect"
+  looting: "Looting"
+  sweeping_edge: "Sweeping Edge"
+  efficiency: "Efficiency"
+  silk_touch: "Silk Touch"
+  unbreaking: "Unbreaking"
+  fortune: "Fortune"
+  power: "Power"
+  punch: "Punch"
+  flame: "Flame"
+  infinity: "Infinity"
+  luck_of_the_sea: "Luck of the Sea"
+  lure: "Lure"
+  lunge: "Lunge"
+  loyalty: "Loyalty"
+  impaling: "Impale"
+  riptide: "Riptide"
+  channeling: "Channeling"
+  multishot: "Multishot"
+  quick_charge: "Quick Charge"
+  piercing: "Piercing"
+  density: "Density"
+  breach: "Breach"
+  wind_burst: "Wind Burst"
+  mending: "Mending"
+  vanishing_curse: "Vanishing Curse"
+  soul_speed: "Soul Speed"
+  swift_sneak: "Swift Sneak"
+  cleaving: "Cleaving"

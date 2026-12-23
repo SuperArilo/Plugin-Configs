@@ -1,0 +1,346 @@
+version: 1.1.5
+teleport:
+  title:
+    main: '&ePlease do not move...'
+    sub-title: '&6<teleport_delay>'
+  cooling: '&eTeleport is on cooldown...'
+  none-location: '&eThere is no previous saved location'
+  costed: '&aThis teleport cost <costed>'
+  again: '&eYou have already sent a teleport request, please wait a while before trying again.'
+  tips-back: '&bLast death location: <death_location> &7/use /back to return or click this message'
+function:
+  tpa:
+    again: '&eYou have already sent a request to &a<tpa_be_sender>'
+    send-message: '&eTeleport request sent to player...'
+    to-message: '&6Player &a<tpa_sender> &6wants to teleport to you'
+    here-message: '&6Player &a<tpa_sender> &6wants you to teleport to them'
+    agree: '&a✔ You accepted this teleport request'
+    been-done: '&cThis request has already been handled, or does not exist!'
+    refuse-success: '&a✔ Refusal sent!'
+    refused: '&6Player &a<tpa_be_sender> &6refused your teleport request'
+    error: '&cTeleport state error, unable to complete teleport'
+  home:
+    create-success: '&a✔ Home created successfully!'
+    id-error: '&cThe home id is invalid'
+    exceeds: '&cYou have exceeded the limit set by your permission group!'
+    exist: '&cA home with the same ID already exists'
+    delete-success: '&a✔ Deleted successfully'
+    not-found: '&cThe home id does not exist'
+  warp:
+    no-permission-teleport: '&cYou do not have permission to teleport to this warp'
+    no-permission-edit: '&cYou do not have permission to edit this warp'
+    create-success: '&a✔ Warp created successfully!'
+    delete-success: '&a✔ Deleted successfully'
+    id-error: '&cThe warp id is invalid'
+    exist: '&cA warp with the same ID already exists'
+    exceeds: '&cYou have exceeded the limit!'
+    not-found: '&cThe warp id is invalid, not found, or has been deleted'
+    not-enough-money: '&cYou do not have enough money to teleport to this warp'
+  spawn:
+    no-spawn: '&cThe server has not set a spawn point yet'
+    create-success: '&a✔ Spawn point created successfully!'
+  rtp:
+    title-searching: '&eSearching...'
+    title-search-count: '&eAttempts remaining &6<rtp_search_count>'
+    location-found: '&a✔ Location found, teleporting...'
+    search-failure: '&c✖ Search failed, please try again'
+    world-disable: '&8Random teleport is disabled in this world'
+    no-rtp: '&eYou have not used random teleport yet'
+    rtp-cancel: '&7The current random teleport has been cancelled'
+    abort-search: "&c✖ Chunk preloading timed out at the current attempt, skipping..."
+  sit:
+    tips: '&fPress &2sneak &fkey to cancel'
+    error-location: '&cSitting is not allowed at the current location'
+  zako:
+    zako-add-success: '&a✔ Whitelist entry added successfully'
+    zako-add-failure: '&c✖ Failed to add, please check the console'
+    zako-add-exist: '&c✖ Failed to add, the player already exists'
+    zako-add-name-invalid: "&c✖ Failed to add, the player name is invalid"
+    zako-check-not-exist: '&c✖ This player does not exist, or has never logged in to the server'
+    whitelist-remove-success: '&a✔ Whitelist entry removed successfully'
+    whitelist-remove-failure: '&c✖ Failed to remove whitelist entry, not found or invalid'
+    ban-remove-success: '&a✔ Ban removed successfully'
+    ban-remove-failure: '&c✖ Failed to remove ban, not found or invalid'
+    had-banned: '&c✖ Failed to add, this player is already banned'
+    banned: '&a✔ Player &6<player_name> &ahas been banned! &7Duration: &6<ban_total_time> &fReason: &3<ban_reason>'
+    list-requesting: '&3Querying data...'
+    list-request-error: '&cData query failed, please check the console'
+    page-title:
+      whitelist: '&7Whitelist List'
+      ban: '&7Ban List'
+  mute:
+    mute-success: '&a✔ Player &6<player_name> &ahas been muted for &6<mute_total_time>&a, reason: &3<mute_reason>'
+    unmute-success: '&a✔ Player &6<player_name> &ahas been unmuted'
+    already-muted: '&c✖ This player is already muted'
+    not-muted: '&c✖ This player is not currently muted'
+    mute-failure: '&c✖ Failed to mute, please check the console'
+    player-muted: '&cYou have been muted! Reason: &3<mute_reason> &7Remaining: &6<mute_end_time>'
+    released: '&a✔ Your mute has been lifted, you can chat normally now'
+    broadcast: '&ePlayer &6<player_name> &ewas muted by operator &6<mute_operator> &efor &6<mute_total_time>'
+    list-requesting: '&3Querying data...'
+    list-request-error: '&cData query failed, please check the console'
+    page-title: '&7Mute List'
+  enchant:
+    not-exist: '&c✖ This enchantment type does not exist'
+    can-not-apply-item: '&c✖ This enchantment cannot be applied to this item'
+    level-too-high: '&c✖ The level exceeds the maximum for this enchantment type'
+    enchant-success: '&a✔ Added enchantment &b<enchant_name> &aat level &6<enchant_level>'
+  itemshow:
+    no-item-in-hand: '&eYou are not holding any item in your main hand'
+    show-to-players: '&aPlayer &6<player_name> &ashowed the item in their hand <show_item>'
+  infinitytotem:
+    enable: '&aInfinite totem usage enabled'
+    disable: '&eInfinite totem usage disabled'
+  vanish:
+    enable: '&aYou have enabled global vanish mode'
+    disable: '&eYou have disabled global vanish mode'
+  gamemode:
+    changed: '&aYour game mode has been changed to &6<player_game_mode>'
+  weather:
+    changed: '&aWeather has been set to &6<world_weather>'
+    type:
+      clear: 'Clear'
+      rain: 'Rain'
+      thunder: 'Thunderstorm'
+  debug:
+    enabled: '&a✔ Debug mode enabled'
+    disabled: '&eDebug mode disabled'
+  unknown: '&cUnknown command, please try again'
+server:
+  time:
+    tips: '&eAdjusting time to &6<execute_target_time>'
+    not-exist-period: '&cTime period does not exist: &3<time_period>'
+    not-allowed-world: '&cAdjusting time is not allowed in this world'
+    skip-to-night: '&eAccelerating to skip the night &7Rate: &5<skip_night_tick_increment>'
+    report-status: '&7Currently <sleep_players> players are sleeping, time acceleration is <skip_night_tick_increment>'
+    name:
+      sunrise: '&eSunrise'
+      day: '&fDay'
+      noon: '&fNoon'
+      sunset: '&eSunset'
+      night: '&7Night'
+      midnight: '&8Midnight'
+      daylight: '&fDaylight'
+      wake_up: '&fWake-up Time'
+  message:
+    about:
+      - 'Server version: &6<server_version>'
+      - 'Plugin name: &6<plugin_name>'
+      - 'Plugin version: &6<plugin_build_version>'
+      - 'Build time: &6<plugin_build_time>'
+      - 'Commit time: &6<plugin_commit_time>'
+      - 'Commit message: &6<plugin_commit_message>'
+      - 'Debug mode enabled: &6<plugin_debug_status>'
+    on-whitelist-login: '&cYou are not on this server''s whitelist, please contact an administrator to be added!'
+    on-first-login: '&aWelcome player &6<player_name> &ato our server!'
+    on-login: '&fPlayer &6<player_name> &fjoined the server!'
+    on-leave: '&fPlayer &6<player_name> &fleft the server!'
+    no-economy: '&cThe server does not use an economy plugin'
+    command-cooldown: "&eYou are sending commands too fast, take a break"
+    chat-cooldown: "&eYou are sending messages too fast, take a break"
+    bungee:
+      can-not-connect: '&cUnable to connect to this server at the moment, please try again later'
+  player:
+    info:
+      - "&fPlayer &6<player_name> &f's information"
+      - "&fBan count: &c<zako_ban_count>"
+      - "&fFirst login time: &6<first_login_server_time>"
+      - "&fLast login time: &6<last_login_server_time>"
+      - "&fTotal online time: &6<total_online_time_on_server>"
+      - "&fOperator: &6<zako_whitelist_operator>"
+      - "&fWhitelist added time: &6<zako_whitelist_add_time>"
+      - "&fRemark: &6<zako_list_item_remark>"
+      - "&fWorld: &8<player_world>"
+      - "&fCurrent location: <player_location>"
+    banned:
+      - ""
+      - ""
+      - "&4You have been banned from this server!"
+      - "&3Reason&f: <ban_reason>"
+      - "&3Remaining time&f: &6<ban_end_time>"
+      - ""
+    zako:
+      list-show:
+        ban:
+          - '&e- &6<player_name>'
+          - '&fReason: &3<ban_reason>'
+          - '&fOperator: &6<ban_operator>'
+          - '&fBan duration: &c<ban_total_time>'
+          - '&fUnban time: &e<ban_end_time>'
+        whitelist:
+          - '&e- &6<player_name>'
+          - '&fOperator: &6<zako_whitelist_operator>'
+          - '&fRemark: <zako_list_item_remark>'
+      unable-record: '&7Possible reason: the player has never logged in to the server'
+    mute:
+      list-show:
+        - '&e- &6<player_name>'
+        - '&fReason: &3<mute_reason>'
+        - '&fOperator: &6<mute_operator>'
+        - '&fMute duration: &c<mute_total_time>'
+        - '&fEnd time: &e<mute_end_time>'
+      unable-record: '&7Possible reason: the player has never logged in to the server'
+    afk:
+      player-leave: "&fPlayer &6<player_name> &fhas temporarily &cleft&f the game"
+      player-back: "&fPlayer &6<player_name> &fis &back in&f the game"
+      break-hint: '&7(Move your view to cancel AFK status)'
+      pass: '&eYou have the &6ari.pass-afk &epermission and will not enter AFK status'
+      title: '&e⏳ You have entered AFK status'
+      sub-title:
+        - '&aRest well, are you grabbing something to eat?'
+        - '&aGo get a glass of water, don''t forget to come back~'
+  boss-bar:
+    player-attack: "<mob> &6<mob_current_health>&f / &3<mob_max_health>"
+  maintenance:
+    on-enable: '&eServer maintenance mode enabled'
+    on-disable: '&aServer maintenance mode disabled'
+    to-player: '&eServer maintenance mode enabled, you will be kicked in &6<maintenance_kick_delay> seconds'
+    when-player-join: '&6The server is under maintenance, please try again later'
+lang:
+  switched: '&a✔ Language switched to &6<lang_code>&a!'
+  not-found: '&cLanguage file does not exist: &6<lang_code>&c, available languages: &7<available_langs>'
+gui:
+  home:
+    title: "%player_name%'s Home List"
+    back:
+      name: 'Back'
+      lore:
+        - '&6Click to go back or close'
+    prev:
+      name: 'Previous Page'
+      lore:
+        - '&6Click to switch to the previous page'
+    next:
+      name: 'Next Page'
+      lore:
+        - '&6Click to switch to the next page'
+    data:
+      lore:
+        - "&2ID: &6<id>"
+        - "&2x: &6<x> &2y: &6<y> &2z: &6<z>"
+        - "&2World: &6<world_name>"
+        - "&7Left-click: &6Teleport"
+        - "&7Right-click: &6Edit"
+  home-edit:
+    title: 'Home Editor'
+    back:
+      name: 'Back'
+      lore:
+        - '&6Click to go back to the home list'
+    icon:
+      name: 'Current Icon'
+      lore:
+        - '&6Drag another block to replace the icon'
+    location:
+      name: "&2x: &6<x> &2y: &6<y> &2z: &6<z>"
+      lore:
+        - '&2Left-click: &6Set to current location'
+    top-slot:
+      name: 'Pin to Top'
+      lore:
+        - '&2Left-click: &6Pin this home to the top'
+        - '&7Current pin status: <top_slot>'
+    rename:
+      lore:
+        - '&2Left-click: &6Reset the display name'
+    delete:
+      name: '&cDelete Home'
+      lore:
+        - '&5Click to delete the home'
+        - '&cThis action is irreversible'
+    save:
+      name: '&6Save Changes'
+  warp:
+    title: 'Warp List'
+    back:
+      name: 'Back'
+      lore:
+        - '&6Click to go back or close'
+    prev:
+      name: 'Previous Page'
+      lore:
+        - '&6Click to switch to the previous page'
+    next:
+      name: 'Next Page'
+      lore:
+        - '&6Click to switch to the next page'
+    data:
+      lore:
+        - "&2ID: &6<id>"
+        - "&2x: &6<x> &2y: &6<y> &2z: &6<z>"
+        - "&2World: &6<world_name>"
+        - "&2Creator: &6<player_name>"
+        - "&3Cost: &7<cost>"
+        - "&3Permission: &7<permission>"
+        - "&7Left-click: &6Teleport"
+        - "&7Right-click: &6Edit"
+  warp-edit:
+    title: 'Warp Editor'
+    back:
+      name: 'Back'
+      lore:
+        - '&6Click to go back to the warp list'
+    icon:
+      name: 'Current Icon'
+      lore:
+        - '&6Drag another block to replace the icon'
+    location:
+      name: "&2x: &6<x> &2y: &6<y> &2z: &6<z>"
+      lore:
+        - '&2Left-click: &6Set to current location'
+    top-slot:
+      name: 'Pin to Top'
+      lore:
+        - '&2Left-click: &6Pin this warp to the top'
+        - '&7Current pin status: <top_slot>'
+    rename:
+      lore:
+        - '&2Left-click: &6Reset the display name'
+    permission:
+      lore:
+        - '&2Left-click: &6Reset the permission node'
+        - '&2Right-click: &6Clear the current permission node'
+    cost:
+      lore:
+        - '&2Left-click: &6Reset the cost price'
+    delete:
+      name: '&cDelete Warp'
+      lore:
+        - '&5Click to delete the warp'
+        - '&cThis action is irreversible'
+    save:
+      name: '&6Save Changes'
+  check-inventory:
+    title: "%player_name%'s Inventory"
+    off-hand:
+      name: "&6Off-hand"
+      lore:
+        - "&7Not equipped"
+    helmet:
+      name: "&6Helmet"
+      lore:
+        - "&7Not equipped"
+    chestplate:
+      name: "&6Chestplate"
+      lore:
+        - "&7Not equipped"
+    leggings:
+      name: "&6Leggings"
+      lore:
+        - "&7Not equipped"
+    boots:
+      name: "&6Boots"
+      lore:
+        - "&7Not equipped"
+    experience:
+      name: "&6Experience"
+      lore:
+        - "&7Total experience earned: &6<player_total_experience>"
+        - "&7Current level: &6<player_level>"
+        - "&7Progress to next level: &6<player_exp>"
+    location:
+      name: "&6Current World"
+      lore:
+        - "<world_name>"
+        - "&2x&7: &6<x> &2y&7: &6<y> &2z&7: &6<z>"
+        - "&7Click to teleport here"
