@@ -1,4 +1,4 @@
-version: 1.3
+version: 1.5
 aliases:
   ari:
     enable: true
@@ -41,7 +41,7 @@ aliases:
     usage: '/time <时间段> 将当前服务器时间调整到指定时候'
   rank:
     enable: true
-    usage: '/rank <页码> 查看在线时长排行榜'
+    usage: '/rank <playtime> 查看在线时长排行榜'
   rtp:
     enable: true
     usage: '/rtp 进行当前世界的随机传送'
