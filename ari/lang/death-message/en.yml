@@ -1,0 +1,446 @@
+version: 1
+custom-death:
+  running-away:
+    public:
+      - ' &7while trying to escape from &2<killer>&7'
+      - ' &7while fighting &2<killer>&7'
+      - ' &7while fleeing from &2<killer>&7''s pursuit'
+      - ' &7while retreating, caught up to by &2<killer>&7'
+      - ' &7fighting while retreating, but &2<killer>&7 found the opening'
+
+  player:
+    air:
+      destine:
+        public:
+          - '&2<victim>&7 died exhausted from the fight against &2<killer>&7'
+          - '&2<victim>&7 could not withstand &2<killer>&7''s assault'
+          - '&2<victim>&7 fell before &2<killer>&7, the outcome decided'
+          - '&2<victim>&7 gave it everything, yet still fell to &2<killer>&7'
+          - '&2<victim>&7 was utterly overwhelmed by &2<killer>&7, unable to strike back'
+      public:
+        - '&2<victim>&7 was slain by &2<killer>&7'
+        - '&2<victim>&7 died from &2<killer>&7''s fierce attack'
+        - '&2<victim>&7 was killed in a single blow by &2<killer>&7'
+        - '&2<victim>&7 dropped at &2<killer>&7''s fists'
+        - '&2<victim>&7 did not survive &2<killer>&7''s onslaught'
+
+    item:
+      destine:
+        public:
+          - '&2<victim>&7''s life was ended by &2<killer>&7''s &2<killer_item>&7'
+          - '&2<victim>&7 was reduced to dust beneath &2<killer>&7''s blade'
+          - '&2<killer>&7, &2<killer_item>&7 in hand, sent &2<victim>&7 into the eternal night'
+          - '&2<victim>&7 failed to dodge; the &2<killer_item>&7 had already pierced through'
+          - '&2<killer>&7 used the &2<killer_item>&7 to draw the final period on &2<victim>&7'
+      public:
+        - '&2<victim>&7 was killed by &2<killer>&7 using a &2<killer_item>&7'
+        - '&2<victim>&7 fell to &2<killer>&7''s &2<killer_item>&7'
+        - '&2<victim>&7 could not block the &2<killer_item>&7 in &2<killer>&7''s hand'
+        - '&2<killer>&7 swung the &2<killer_item>&7 and ended &2<victim>&7'
+        - '&2<victim>&7 closed their eyes amid the glint of the &2<killer_item>&7'
+
+    projectile:
+      destine:
+        public:
+          - '&2<victim>&7 was precisely hit by &2<killer>&7''s ranged shot'
+          - '&2<victim>&7 fell to the &2<killer_item>&7 fired by &2<killer>&7'
+          - '&2<victim>&7 could not dodge the fatal strike; fate was sealed'
+          - '&2<killer>&7''s ranged strike nailed &2<victim>&7 to the list of the dead'
+          - '&2<victim>&7''s escape route was sealed off by &2<killer>&7''s &2<killer_item>&7'
+      public:
+        - '&2<victim>&7 was killed at range by &2<killer>&7 with a &2<killer_item>&7'
+        - '&2<victim>&7 was pierced by &2<killer>&7''s ranged attack'
+        - '&2<victim>&7 could not evade &2<killer>&7''s incoming shot'
+        - '&2<killer>&7''s &2<killer_item>&7 flew across the battlefield and struck &2<victim>&7 true'
+        - '&2<victim>&7 lost the ranged duel against &2<killer>&7'
+
+    fall:
+      destine:
+        public:
+          - '&2<victim>&7 fell to their death because of &2<killer>&7'
+          - '&2<victim>&7 was cornered by &2<killer>&7 and fell to their death'
+          - '&2<victim>&7 slipped and fell while evading &2<killer>&7'
+          - '&2<victim>&7''s fatal fall was driven by &2<killer>&7''s relentless pressure'
+          - '&2<victim>&7 was chased by &2<killer>&7 and finally stepped into empty air'
+      public:
+        - '&2<victim>&7 fell from a high place'
+        - '&2<victim>&7 took a fatal fall from above'
+        - '&2<victim>&7 stepped into thin air and tumbled into the abyss'
+        - '&2<victim>&7 failed to grab the edge and fell'
+        - '&2<victim>&7 left a heavy mark on the ground'
+
+    fire:
+      destine:
+        public:
+          - '&2<victim>&7 was consumed by the flames &2<killer>&7 ignited'
+          - '&2<victim>&7 turned to embers in the sea of fire &2<killer>&7 set ablaze'
+          - '&2<victim>&7 could not escape the fire &2<killer>&7 created'
+          - '&2<victim>&7''s life was burned away by the flames &2<killer>&7 started'
+          - '&2<victim>&7 was burned alive under &2<killer>&7''s watch'
+      public:
+        - '&2<victim>&7 perished in the flames'
+        - '&2<victim>&7 was consumed by fire'
+        - '&2<victim>&7 was burned beyond recognition'
+        - '&2<victim>&7 could not escape the blaze'
+        - '&2<victim>&7 stopped breathing in the scorching heat'
+
+    lightning:
+      destine:
+        public:
+          - '&2<victim>&7 was struck down by the lightning &2<killer>&7 summoned'
+          - '&2<victim>&7 was hit by lightning in front of &2<killer>&7'
+          - '&2<victim>&7 was charred by the bolt &2<killer>&7 called down'
+          - '&2<victim>&7 endured the divine punishment &2<killer>&7 unleashed'
+          - '&2<victim>&7 met their end beneath the storm cloud &2<killer>&7 brought'
+      public:
+        - '&2<victim> &7was struck by lightning'
+        - '&2<victim> &7could not survive the thunder tribulation'
+        - '&2<victim> &7had their life taken by a bolt'
+        - '&2<victim> &7fell amid the thunder'
+        - '&2<victim> &7became a victim of the storm'
+
+    suffocation:
+      destine:
+        public:
+          - '&2<victim>&7 was sealed into a wall by &2<killer>&7 and suffocated'
+          - '&2<victim>&7 was trapped inside blocks by &2<killer>&7, breath cut off'
+          - '&2<victim>&7 was buried in a wall while struggling with &2<killer>&7'
+          - '&2<victim>&7 was driven into a dead end by &2<killer>&7 and smothered'
+          - '&2<victim>&7''s suffocation was the cage &2<killer>&7 built'
+      public:
+        - '&2<victim>&7 suffocated inside a wall'
+        - '&2<victim>&7 got stuck in blocks and suffocated'
+        - '&2<victim>&7 could not find an air hole'
+        - '&2<victim>&7 died in a sealed block space'
+        - '&2<victim>&7 was buried beneath stone'
+
+    drowning:
+      destine:
+        public:
+          - '&2<victim>&7 sank to the bottom because of &2<killer>&7'
+          - '&2<victim>&7 was knocked underwater by &2<killer>&7 and never surfaced'
+          - '&2<victim>&7 drowned while fleeing from &2<killer>&7'
+          - '&2<victim>&7 was dragged into deep water by &2<killer>&7'
+          - '&2<victim>&7''s watery grave was orchestrated by &2<killer>&7'
+      public:
+        - '&2<victim>&7 drowned'
+        - '&2<victim>&7 could not swim to shore'
+        - '&2<victim>&7 ran out of air underwater'
+        - '&2<victim>&7 was entangled by water plants below'
+        - '&2<victim>&7 sank beneath the water and never resurfaced'
+
+    freeze:
+      destine:
+        public:
+          - '&2<victim>&7 froze to death in the cold because of &2<killer>&7'
+          - '&2<victim>&7 was driven to the snowfields by &2<killer>&7 and frozen solid'
+          - '&2<victim>&7 ran out of body heat while evading &2<killer>&7'
+          - '&2<victim>&7''s frozen body was the fate &2<killer>&7 gift them'
+          - '&2<victim>&7 was chased by &2<killer>&7 and finally froze and fell'
+      public:
+        - '&2<victim>&7 was frozen stiff by the cold'
+        - '&2<victim>&7 could not withstand the biting wind'
+        - '&2<victim>&7 became an ice sculpture on the snowfield'
+        - '&2<victim>&7''s blood froze in the cold night'
+        - '&2<victim>&7 froze to death in the icy wastes'
+
+    suicide:
+      destine:
+        public:
+          - '&2<victim>&7 chose to end their own life'
+          - '&2<victim>&7 said their own goodbye to this world'
+          - '&2<victim>&7 gave up moving forward and slept peacefully'
+          - '&2<victim>&7 drew the final period on their own story'
+          - '&2<victim>&7 found the world boring and left ahead'
+      public:
+        - '&2<victim>&7 chose to end themselves'
+        - '&2<victim>&7 took their own life'
+        - '&2<victim>&7 no longer wished to continue this journey'
+        - '&2<victim>&7 finished themselves off'
+        - '&2<victim>&7 turned and walked into another world'
+
+    void:
+      destine:
+        public:
+          - '&2<victim>&7 was cast into the endless void by &2<killer>&7'
+          - '&2<victim>&7 fell into a world rift because of &2<killer>&7'
+          - '&2<victim>&7 fell into the void under &2<killer>&7''s attack'
+          - '&2<victim>&7 was forced by &2<killer>&7 to leap into the void'
+          - '&2<victim>&7''s disappearance was &2<killer>&7''s handiwork'
+      public:
+        - '&2<victim>&7 fell into the void'
+        - '&2<victim>&7 slipped into another dimension'
+        - '&2<victim>&7 dropped into a crack in the world'
+        - '&2<victim>&7 slipped into the bottomless abyss'
+        - '&2<victim>&7 was swallowed by the void, without a trace'
+
+    wither:
+      destine:
+        public:
+          - '&2<victim>&7 suffered &2<killer>&7''s wither curse and wasted away'
+          - '&2<victim>&7 was eroded entirely by the wither power &2<killer>&7 imposed'
+          - '&2<victim>&7 withered to ash because of &2<killer>&7'
+          - '&2<victim>&7''s life withered under &2<killer>&7''s wither effect'
+          - '&2<victim>&7''s withering came from &2<killer>&7''s fatal blow'
+      public:
+        - '&2<victim>&7 faded away in wither'
+        - '&2<victim>&7 was tormented to death by wither'
+        - '&2<victim>&7''s wounds would not heal, and they withered away'
+        - '&2<victim>&7 drew their last breath in black wither'
+        - '&2<victim>&7''s life was drained by wither'
+
+    fly_into_wall:
+      destine:
+        public:
+          - '&2<victim>&7 was knocked flying by &2<killer>&7 and died hitting a wall'
+          - '&2<victim>&7 was slammed into a wall at high speed by &2<killer>&7'
+          - '&2<victim>&7 lost control under &2<killer>&7''s attack and crashed headfirst'
+          - '&2<victim>&7''s flight ended at the wall &2<killer>&7 chose for them'
+          - '&2<victim>&7 was sent airborne by &2<killer>&7 and perished against the wall'
+      public:
+        - '&2<victim>&7 discovered the power of kinetic energy'
+        - '&2<victim>&7 learned the law of conservation of momentum'
+        - '&2<victim>&7 tested the hardness of a wall with their body'
+        - '&2<victim>&7 flew too fast to stop'
+        - '&2<victim>&7 had a close encounter with the wall, at a heavy cost'
+
+    kill:
+      destine:
+        public:
+          - '&2<victim>&7 was forcibly erased from the world'
+          - '&2<victim>&7''s life was directly revoked'
+          - '&2<victim>&7 received an instant-death verdict from the rules themselves'
+          - '&2<victim>&7''s existence was wiped out in an instant by an unseen force'
+          - '&2<victim>&7''s life was ended by the ultimate command'
+      public:
+        - '&2<victim>&7''s existence was erased'
+        - '&2<victim>&7 died by an irresistible force'
+        - '&2<victim>&7''s life was directly reclaimed by the rules'
+        - '&2<victim>&7 was turned to nothing by a single command'
+        - '&2<victim>&7 was completely removed from the world'
+
+    starvation:
+      destine:
+        public:
+          - '&2<victim>&7 starved to death under &2<killer>&7''s siege'
+          - '&2<victim>&7 had their supplies cut off by &2<killer>&7 and starved'
+          - '&2<victim>&7 died of hunger and thirst under &2<killer>&7''s blockade'
+          - '&2<victim>&7''s hunger was entirely &2<killer>&7''s doing'
+          - '&2<victim>&7 was pushed to exhaustion by &2<killer>&7'
+      public:
+        - '&2<victim>&7 starved to death'
+        - '&2<victim>&7 could not find food and starved'
+        - '&2<victim>&7 fell during the famine'
+        - '&2<victim>&7''s stomach was long empty, and their life faded with it'
+        - '&2<victim>&7 was dragged into the abyss by hunger'
+
+    sonic_boom:
+      destine:
+        public:
+          - '&2<victim>&7 was torn apart by &2<killer>&7''s sonic boom'
+          - '&2<victim>&7 died from &2<killer>&7''s deafening roar'
+          - '&2<victim>&7 was reduced to ash in &2<killer>&7''s sound wave'
+          - '&2<victim>&7 could not withstand &2<killer>&7''s sonic attack'
+          - '&2<victim>&7 was killed by a single roar from &2<killer>&7'
+      public:
+        - '&2<victim>&7 was erased by &2<killer>&7 with a sonic boom'
+        - '&2<victim>&7''s insides were shattered by the sonic boom'
+        - '&2<victim>&7 did not survive the sound wave'
+        - '&2<victim>&7 was overwhelmed by a piercing sound wave'
+        - '&2<victim>&7 was broken apart by the sonic attack'
+
+    magic:
+      destine:
+        public:
+          - '&2<victim>&7 was ended by &2<killer>&7''s magic'
+          - '&2<victim>&7 lost their life to &2<killer>&7''s spell'
+          - '&2<victim>&7 fell to &2<killer>&7''s lethal magic on the spot'
+          - '&2<victim>&7 could not resist &2<killer>&7''s arcane power'
+      public:
+        - '&2<victim>&7 was killed by &2<killer>&7''s magic'
+        - '&2<victim>&7 died from &2<killer>&7''s sorcery'
+        - '&2<victim>&7''s body was pierced by magical light'
+        - '&2<victim>&7 was struck down by a surge of magic'
+
+    explosion:
+      destine:
+        public:
+          - '&2<victim>&7 was shattered to pieces in the explosion'
+          - '&2<victim>&7 was swallowed by the deafening blast'
+          - '&2<victim>&7 vanished in the explosion &2<killer>&7 caused'
+          - '&2<victim>&7 was torn to fragments by the scorching blast wave'
+          - '&2<victim>&7 was left nothing but scorched black after that loud boom'
+      public:
+        - '&2<victim>&7 was blown up by the explosion &2<killer>&7 caused'
+        - '&2<victim>&7 was caught in the blast and died on the spot'
+        - '&2<victim>&7 could not escape the blast radius'
+        - '&2<victim>&7 was blown to bits'
+        - '&2<victim>&7 turned to ash in the explosion'
+
+    thorns:
+      destine:
+        public:
+          - '&2<victim>&7 was killed by the thorns of &2<killer>&7 reflecting damage'
+          - '&2<victim>&7''s attack rebounded and they died from their own strike'
+          - '&2<victim>&7''s all-out hit ended up costing them their life'
+          - '&2<killer>&7''s thorny armor returned all the damage'
+          - '&2<victim>&7 struck the thorns, but was the one who fell'
+      public:
+        - '&2<victim>&7 was killed by &2<killer>&7''s thorns'
+        - '&2<victim>&7''s attack was reflected by thorns and hit them'
+        - '&2<victim>&7 hit &2<killer>&7, but fell themselves'
+        - '&2<victim>&7 suffered the thorns'' curse and died from reflected damage'
+        - '&2<victim>&7 was killed by the reflected force'
+
+  mob:
+    air:
+      destine:
+        public:
+          - '&2<victim>&7 was bested in the fight against &2<killer>&7'
+          - '&2<victim>&7 could not withstand &2<killer>&7''s attack'
+          - '&2<victim>&7 was ended by &2<killer>&7 in the most primal way'
+          - '&2<victim>&7 lost their life under &2<killer>&7''s claws'
+          - '&2<victim>&7 fell to &2<killer>&7''s pounce'
+      public:
+        - '&2<victim>&7 was slain by &2<killer>&7'
+        - '&2<victim>&7 died from &2<killer>&7''s ambush'
+        - '&2<victim>&7 could not dodge &2<killer>&7''s attack'
+        - '&2<victim>&7 stood no chance against &2<killer>&7'
+        - '&2<victim>&7 was torn to pieces by &2<killer>&7'
+
+    item:
+      destine:
+        public:
+          - '&2<victim>&7 was killed by &2<killer>&7 using a &2<killer_item>&7'
+          - '&2<victim>&7 fell beneath &2<killer>&7''s weapon'
+          - '&2<killer>&7 swung the &2<killer_item>&7 and utterly defeated &2<victim>&7'
+          - '&2<victim>&7 could not withstand the edge of &2<killer>&7''s &2<killer_item>&7'
+          - '&2<killer>&7''s &2<killer_item>&7 cut down &2<victim>&7 without mercy'
+      public:
+        - '&2<victim>&7 was killed by &2<killer>&7 using a &2<killer_item>&7'
+        - '&2<victim>&7 fell to &2<killer>&7''s &2<killer_item>&7'
+        - '&2<victim>&7 could not block &2<killer>&7''s weapon'
+        - '&2<killer>&7 ended &2<victim>&7 with the &2<killer_item>&7'
+        - '&2<victim>&7 perished beneath the swinging &2<killer_item>&7'
+
+    projectile:
+      destine:
+        public:
+          - '&2<victim>&7 was shot down by &2<killer>&7''s ranged attack'
+          - '&2<victim>&7 fell to the &2<killer_item>&7 fired by &2<killer>&7'
+          - '&2<victim>&7 could not evade &2<killer>&7''s deadly shot'
+          - '&2<killer>&7''s &2<killer_item>&7 flew from afar and struck &2<victim>&7 true'
+          - '&2<victim>&7 was killed by a single shot from &2<killer>&7 in the shadows'
+      public:
+        - '&2<victim>&7 was shot by &2<killer>&7 with a &2<killer_item>&7'
+        - '&2<victim>&7 was knocked down by &2<killer>&7''s ranged weapon'
+        - '&2<victim>&7 could not dodge &2<killer>&7''s flying projectile'
+        - '&2<killer>&7''s single &2<killer_item>&7 took &2<victim>&7 away'
+        - '&2<victim>&7 fell under &2<killer>&7''s ranged firepower'
+
+    explosion:
+      destine:
+        public:
+          - '&2<victim>&7 was caught up in &2<killer>&7''s explosion'
+          - '&2<victim>&7 was reduced to ash in &2<killer>&7''s blast'
+          - '&2<victim>&7 perished together in &2<killer>&7''s explosion'
+          - '&2<killer>&7''s explosion tore &2<victim>&7 to pieces'
+          - '&2<victim>&7 could not escape the fire &2<killer>&7 created'
+      public:
+        - '&2<victim>&7 was blown up by &2<killer>&7'
+        - '&2<victim>&7 died from &2<killer>&7''s explosion'
+        - '&2<victim>&7 was blown to nothingness'
+        - '&2<victim>&7 was swallowed by &2<killer>&7''s blast amid the roar'
+        - '&2<victim>&7 was fatally struck by &2<killer>&7''s explosion'
+
+  falling-blocks:
+    anvil:
+      destine:
+        public:
+          - '&2<victim>&7 was pushed under an anvil by &2<killer>&7'
+          - '&2<victim>&7 was struck by an anvil because of &2<killer>&7'
+          - '&2<victim>&7 was doomed by &2<killer>&7''s scheme as the anvil above passed judgment'
+          - '&2<victim>&7 was driven by &2<killer>&7 to where the anvil fell, dying on the spot'
+          - '&2<victim>&7''s death was a joint effort of &2<killer>&7 and the anvil'
+      public:
+        - '&2<victim>&7 was squashed by an anvil'
+        - '&2<victim>&7 was crushed by an anvil'
+        - '&2<victim>&7 caught a falling anvil on their head'
+        - '&2<victim>&7 was hit by an anvil falling from above'
+        - '&2<victim>&7 noticed something overhead — it was an anvil'
+
+  block:
+    cactus:
+      destine:
+        public:
+          - '&2<victim>&7 was pushed toward the cactus spikes by &2<killer>&7'
+          - '&2<victim>&7 crashed into a deadly cactus because of &2<killer>&7'
+          - '&2<victim>&7 lunged into a cactus patch while evading &2<killer>&7'
+          - '&2<victim>&7 was cornered by &2<killer>&7 with nowhere to go but into the cactus'
+
+      public:
+        - '&2<victim>&7 was pricked to death by a cactus'
+        - '&2<victim>&7 tried to get close to a cactus and got the short end'
+        - '&2<victim>&7 smacked right into a cactus'
+        - '&2<victim>&7 was finished off by cactus spikes'
+        - '&2<victim>&7 underestimated the cactus'' lethality'
+
+    magma_block:
+      destine:
+        public:
+          - '&2<victim>&7 was forced onto a magma block by &2<killer>&7 and burned alive'
+          - '&2<victim>&7 stepped onto a scorching magma block because of &2<killer>&7'
+          - '&2<victim>&7 was swallowed by the flames beneath them, driven by &2<killer>&7'
+          - '&2<victim>&7''s feet were burned through by the magma block &2<killer>&7 set'
+          - '&2<victim>&7''s death was a conspiracy between &2<killer>&7 and the scorching ground'
+      public:
+        - '&2<victim>&7 discovered the floor was magma'
+        - '&2<victim>&7 stepped on a scorching magma block'
+        - '&2<victim>&7 jumped from the hot ground, then fell down'
+        - '&2<victim>&7 did not watch out for the scorching block beneath'
+        - '&2<victim>&7 was roasted to death by the magma block'
+
+    sweet_berry_bush:
+      destine:
+        public:
+          - '&2<victim>&7 was driven into sweet berry bushes by &2<killer>&7 and bled out'
+          - '&2<victim>&7 was cut by berry bush thorns because of &2<killer>&7'
+          - '&2<victim>&7 fell into deadly bushes while fleeing &2<killer>&7'
+          - '&2<victim>&7''s wounds were left by &2<killer>&7 using the berries'' hand'
+          - '&2<victim>&7 was outmaneuvered by &2<killer>&7 and fell to the berry thorns'
+      public:
+        - '&2<victim>&7 was pricked to death by sweet berry bushes'
+        - '&2<victim>&7 lost their life in the berry bushes'
+        - '&2<victim>&7 could not avoid those sharp thorns'
+        - '&2<victim>&7 was cut to death by berry bush thorns'
+        - '&2<victim>&7 underestimated the sweet berry''s defense'
+
+    lava:
+      destine:
+        public:
+          - '&2<victim>&7 was thrown into lava by &2<killer>&7 and turned to ash'
+          - '&2<victim>&7 fell into scorching lava because of &2<killer>&7'
+          - '&2<victim>&7 tumbled into a lava lake under &2<killer>&7''s attack'
+          - '&2<victim>&7''s incineration was masterminded by &2<killer>&7'
+          - '&2<victim>&7 was forced by &2<killer>&7 to jump into the lava'
+      public:
+        - '&2<victim>&7 tried to swim in lava'
+        - '&2<victim>&7 fell into the lava'
+        - '&2<victim>&7 was burned to ash by the lava'
+        - '&2<victim>&7 did not survive the lava'
+        - '&2<victim>&7 was swallowed by the scorching lava'
+
+    pointed_dripstone:
+      destine:
+        public:
+          - '&2<victim>&7 was pushed toward the tip of a stalagmite by &2<killer>&7'
+          - '&2<victim>&7 was impaled by a stalagmite because of &2<killer>&7'
+          - '&2<victim>&7 fell toward a deadly stalagmite while evading &2<killer>&7'
+          - '&2<victim>&7''s death was a masterpiece of &2<killer>&7 and the stalagmite working together'
+          - '&2<victim>&7 was forced by &2<killer>&7 to crash into a stalagmite'
+      public:
+        - '&2<victim>&7 was impaled by a stalagmite'
+        - '&2<victim>&7 crashed into a sharp stalagmite'
+        - '&2<victim>&7 had their life taken by sharp stone'
+        - '&2<victim>&7 could not avoid that deadly stalagmite'
+        - '&2<victim>&7 kicked the bucket on a stalagmite'
