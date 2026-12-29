@@ -1,4 +1,4 @@
-version: 1.1.7
+version: 1.1.8
 teleport:
   title:
     main: '&e请不要移动...'
@@ -104,6 +104,8 @@ function:
       clear: '晴天'
       rain: '下雨'
       thunder: '雷暴'
+  coord:
+    show: '&6坐标: <player_location> &8| &6维度: <player_world> &8| &6群系: <player_biome>'
   debug:
     enabled: '&a✔ 已开启调试模式'
     disabled: '&e已关闭调试模式'

@@ -1,4 +1,4 @@
-version: 1.5
+version: 1.6
 aliases:
   ari:
     enable: true
@@ -75,6 +75,9 @@ aliases:
   afk:
     enable: true
     usage: "/afk <player> 让自己或者指定玩家进入 AFK 状态"
+  coord:
+    enable: true
+    usage: '/coord 显示当前坐标'
   vanish:
     enable: true
     usage: "/vanish 让自己进入全局隐身状态"

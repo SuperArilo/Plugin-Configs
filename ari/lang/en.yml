@@ -1,4 +1,4 @@
-version: 1.1.7
+version: 1.1.8
 teleport:
   title:
     main: '&ePlease do not move...'
@@ -104,6 +104,8 @@ function:
       clear: 'Clear'
       rain: 'Rain'
       thunder: 'Thunderstorm'
+  coord:
+    show: '&6Coordinates: <player_location> &8| &6Dimension: <player_world> &8| &6Biome: <player_biome>'
   debug:
     enabled: '&a✔ Debug mode enabled'
     disabled: '&eDebug mode disabled'
