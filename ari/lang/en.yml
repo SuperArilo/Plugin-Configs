@@ -107,6 +107,12 @@ function:
   debug:
     enabled: '&a✔ Debug mode enabled'
     disabled: '&eDebug mode disabled'
+    cache:
+      header: '&6Cache repositories (&e<count>&6)'
+      entry: '&b<entity> &7<scope>  id=<id>  singles=<singles>  collections=<collections>'
+      total: '&6Total entries: &e<count>'
+      cleared: '&aCleared cache of &e<count> &arepositories.'
+      unknown-entity: '&cUnknown entity: &e<entity>'
   unknown: '&cUnknown command, please try again'
 server:
   time:

@@ -107,6 +107,12 @@ function:
   debug:
     enabled: '&a✔ 已开启调试模式'
     disabled: '&e已关闭调试模式'
+    cache:
+      header: '&6缓存仓库 (&e<count>&6)'
+      entry: '&b<entity> &7<scope>  id=<id>  singles=<singles>  collections=<collections>'
+      total: '&6总条目: &e<count>'
+      cleared: '&a已清空 &e<count> &a个仓库的缓存'
+      unknown-entity: '&c未知实体: &e<entity>'
   unknown: '&c未知指令，请重新输入'
 server:
   time:
