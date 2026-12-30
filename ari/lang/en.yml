@@ -1,4 +1,4 @@
-version: 1.1.9
+version: 1.1.10
 teleport:
   title:
     main: '&ePlease do not move...'
@@ -82,6 +82,7 @@ function:
     page-title: '&7Mute List'
   rank:
     page-title: '&7Online Time Ranking'
+    money-page-title: '&7Money Ranking'
   enchant:
     not-exist: '&c✖ This enchantment type does not exist'
     can-not-apply-item: '&c✖ This enchantment cannot be applied to this item'
@@ -209,7 +210,8 @@ server:
         - '&aRest well, are you grabbing something to eat?'
         - '&aGo get a glass of water, don''t forget to come back~'
     rank:
-      list-show: '&e#<playtime_rank> &6<player_name> &7Online time: &6<total_online_time_on_server>'
+      list-show: '&e#<list_item_rank> &6<player_name> &7Online time: &6<total_online_time_on_server>'
+      money-list-show: '&e#<list_item_rank> &6<player_name> &7Balance: &6<player_balance>'
   boss-bar:
     player-attack: "<mob> &6<mob_current_health>&f / &3<mob_max_health>"
   maintenance:
