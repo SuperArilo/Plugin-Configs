@@ -1,4 +1,4 @@
-version: 1.6
+version: 1.7
 aliases:
   ari:
     enable: true
@@ -78,6 +78,12 @@ aliases:
   coord:
     enable: true
     usage: '/coord 显示当前坐标'
+  bal:
+    enable: true
+    usage: '/bal 查看自己的账户余额'
+  pay:
+    enable: true
+    usage: '/pay <玩家> <金额> 向其他玩家转账'
   vanish:
     enable: true
     usage: "/vanish 让自己进入全局隐身状态"

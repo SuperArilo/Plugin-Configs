@@ -1,4 +1,4 @@
-version: 1.1.8
+version: 1.1.9
 teleport:
   title:
     main: '&ePlease do not move...'
@@ -106,15 +106,24 @@ function:
       thunder: 'Thunderstorm'
   coord:
     show: '&6Coordinates: <player_location> &8| &6Dimension: <player_world> &8| &6Biome: <player_biome>'
+  economy:
+    balance: '&6Balance: &e<player_balance> &7<currency>'
+    pay-success: '&aPaid &e<pay_amount> &ato &b<pay_target>'
+    pay-received: '&b<pay_sender> &apaid you &e<pay_amount>'
+    not-enough: '&cInsufficient balance, current &e<player_balance> &7<currency>'
+    self: '&cYou cannot pay yourself'
+    target-not-exist: '&cTarget player does not exist'
+    target-offline: '&cTarget player is offline'
+    amount-error: '&cInvalid amount'
   debug:
     enabled: '&a✔ Debug mode enabled'
     disabled: '&eDebug mode disabled'
     cache:
-      header: '&6Cache repositories (&e<count>&6)'
-      entry: '&b<entity> &7<scope>  id=<id>  singles=<singles>  collections=<collections>'
-      total: '&6Total entries: &e<count>'
-      cleared: '&aCleared cache of &e<count> &arepositories.'
-      unknown-entity: '&cUnknown entity: &e<entity>'
+      header: '&6Cache repositories (&e<cache_count>&6)'
+      entry: '&b<entity_name> &7<entity_scope>  id=<entity_id>  singles=<single_count>  collections=<collection_count>'
+      total: '&6Total entries: &e<cache_count>'
+      cleared: '&aCleared cache of &e<cache_count> &arepositories.'
+      unknown-entity: '&cUnknown entity: &e<entity_name>'
   unknown: '&cUnknown command, please try again'
 server:
   time:
@@ -200,7 +209,7 @@ server:
         - '&aRest well, are you grabbing something to eat?'
         - '&aGo get a glass of water, don''t forget to come back~'
     rank:
-      list-show: '&e#<rank> &6<player_name> &7Online time: &6<online_time>'
+      list-show: '&e#<playtime_rank> &6<player_name> &7Online time: &6<total_online_time_on_server>'
   boss-bar:
     player-attack: "<mob> &6<mob_current_health>&f / &3<mob_max_health>"
   maintenance:

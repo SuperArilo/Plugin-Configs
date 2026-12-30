@@ -1,4 +1,4 @@
-version: 1.1.8
+version: 1.1.9
 teleport:
   title:
     main: '&e请不要移动...'
@@ -106,15 +106,24 @@ function:
       thunder: '雷暴'
   coord:
     show: '&6坐标: <player_location> &8| &6维度: <player_world> &8| &6群系: <player_biome>'
+  economy:
+    balance: '&6余额: &e<player_balance> &7<currency>'
+    pay-success: '&a已支付 &e<pay_amount> &a给 &b<pay_target>'
+    pay-received: '&b<pay_sender> &a支付给你 &e<pay_amount>'
+    not-enough: '&c余额不足，当前剩余 &e<player_balance> &7<currency>'
+    self: '&c不能支付给自己'
+    target-not-exist: '&c目标玩家不存在'
+    target-offline: '&c目标玩家不在线'
+    amount-error: '&c金额无效'
   debug:
     enabled: '&a✔ 已开启调试模式'
     disabled: '&e已关闭调试模式'
     cache:
-      header: '&6缓存仓库 (&e<count>&6)'
-      entry: '&b<entity> &7<scope>  id=<id>  singles=<singles>  collections=<collections>'
-      total: '&6总条目: &e<count>'
-      cleared: '&a已清空 &e<count> &a个仓库的缓存'
-      unknown-entity: '&c未知实体: &e<entity>'
+      header: '&6缓存仓库 (&e<cache_count>&6)'
+      entry: '&b<entity_name> &7<entity_scope>  id=<entity_id>  singles=<single_count>  collections=<collection_count>'
+      total: '&6总条目: &e<cache_count>'
+      cleared: '&a已清空 &e<cache_count> &a个仓库的缓存'
+      unknown-entity: '&c未知实体: &e<entity_name>'
   unknown: '&c未知指令，请重新输入'
 server:
   time:
@@ -200,7 +209,7 @@ server:
         - '&a好好休息，是不是在吃饭呢？'
         - '&a去喝杯水吧，别忘了回来~'
     rank:
-      list-show: '&e#<rank> &6<player_name> &7在线时长: &6<online_time>'
+      list-show: '&e#<playtime_rank> &6<player_name> &7在线时长: &6<total_online_time_on_server>'
   boss-bar:
     player-attack: "<mob> &6<mob_current_health>&f / &3<mob_max_health>"
   maintenance:
